@@ -1,0 +1,7 @@
+*.zip
+*.sql
+*.dump
+*.pdf
+.idea/
+.vscode/
+.DS_Store
